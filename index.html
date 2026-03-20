@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - Skyeas Creator</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+        
+        header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        section {
+            margin: 50px 0;
+        }
+        
+        section h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 10px;
+        }
+        
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        
+        .project-card {
+            background: #f4f4f4;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .project-card h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+        
+        a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Skyeas Creator</h1>
+        <p>Software Engineering Student | Building Amazing Things</p>
+    </header>
+    
+    <div class="container">
+        <section>
+            <h2>About Me</h2>
+            <p>
+                I'm a software engineering student passionate about learning and building projects. 
+                I'm learning Git, web development, and modern programming practices. 
+                This is my journey to becoming a great developer!
+            </p>
+        </section>
+        
+        <section>
+            <h2>Projects</h2>
+            <div class="projects">
+                <div class="project-card">
+                    <h3>This Portfolio Website</h3>
+                    <p>My first real project - a portfolio website built with HTML and CSS.</p>
+                    <p><a href="https://github.com/skyeas-creator/my-portfolio">View on GitHub →</a></p>
+                </div>
+                <div class="project-card">
+                    <h3>Coming Soon...</h3>
+                    <p>More amazing projects coming as I continue learning!</p>
+                </div>
+            </div>
+        </section>
+        
+        <section>
+            <h2>Skills (Learning)</h2>
+            <ul>
+                <li>Git & Version Control</li>
+                <li>HTML & CSS</li>
+                <li>JavaScript (Coming Soon)</li>
+                <li>Problem Solving</li>
+            </ul>
+        </section>
+        
+        <section>
+            <h2>Contact</h2>
+            <p>
+                <strong>GitHub:</strong> <a href="https://github.com/skyeas-creator">github.com/skyeas-creator</a>
+            </p>
+        </section>
+    </div>
+    
+    <footer>
+        <p>&copy; 2026 Skyeas Creator. All rights reserved.</p>
+    </footer>
+</body>
+</html>
